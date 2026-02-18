@@ -1,0 +1,96 @@
+.drop-zone {
+    border: 2px dashed #ccc;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.drop-zone:hover {
+    border-color: #4f46e5;
+}
+
+.loading {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* Estilo general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /*Aqui solo elimine el color de fondo, porque se me ocurrio colocar una imagen con una url, pero deje la linea
+    comentada por si queria regresar mejor con el color.*/
+    
+    /*background: linear-gradient(135deg, #ffe4ec, #f9c5d1);*/
+    background: url('https://marketplace.canva.com/EAFjvluV7Wo/2/0/1600w/canva-fondo-de-pantalla-gradiente-rosa-y-celeste-pastel-h_F-FdyBGSk.jpg') no-repeat center center fixed;
+    color: #4a2c2c;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Encabezado */
+h1 {
+    color: #d63384;
+    margin-top: 30px;
+    font-size: 2.2em;
+    text-shadow: 2px 2px #f8d7da;
+    background-color: #ede7f6;
+}
+
+/* Zona de carga */
+.drop-zone {
+    border: 2px dashed #d63384;
+    background-color: #fff0f6;
+    padding: 40px;
+    margin: 30px auto;
+    width: 60%;
+    max-width: 500px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.drop-zone:hover {
+    border-color: #ff69b4;
+    background-color: #ffe4ec;
+}
+
+/* Botón */
+button {
+    background-color: #d63384;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff69b4;
+}
+
+button.loading {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Texto de estado */
+#status {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #6f1d3e;
+}
+
+/* Imagen cargada */
+#imagen {
+    margin-top: 20px;
+    max-width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(214, 51, 132, 0.4);
+}
+
+
